@@ -1,2 +1,2 @@
-pillow==10.3.0
-pypdf==4.2.0
+pillow==13.0.0
+pypdf==6.21.4
